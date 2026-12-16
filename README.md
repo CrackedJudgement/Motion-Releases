@@ -1,5 +1,9 @@
 # Motion for Android
 
+> [!WARNING]
+> **AI-generated software**
+> OpenAI Codex generated Motion’s Android code under the project owner’s direction. The app may contain bugs. Gesture detection and battery use can vary by phone. Review each permission and grant only the access you need for the features you use.
+
 [Download the latest Motion.apk](https://github.com/CrackedJudgement/Motion-Releases/releases/latest/download/Motion.apk) · [All releases](https://github.com/CrackedJudgement/Motion-Releases/releases)
 
 Android 8 or newer. Install over 1.3 or later to keep settings. Earlier test builds use separate signing keys. Android normally blocks downgrades. Uninstalling clears settings.

@@ -33,7 +33,9 @@ jobs:
             flags=(--latest=false)
             if ((i<3)); then flags+=(--prerelease); fi
             if ((i==last)); then flags=(--latest); fi
-            jq -r .notes update.json > notes
+            cat NOTICE.md > notes
+            echo >> notes
+            jq -r .notes update.json >> notes
             echo >> notes
             echo "SHA-256: $(jq -r .sha256 update.json)" >> notes
             gh release create "v$v" "$file" update.json --title "Motion $v" --notes-file notes --target "$GITHUB_SHA" "${flags[@]}"
@@ -44,3 +46,24 @@ jobs:
           curl -fsSL --retry 4 --retry-all-errors "https://github.com/$GITHUB_REPOSITORY/releases/latest/download/Motion.apk" -o public.apk
           cmp public.apk "apk/$(jq -r ".[$last].version" versions.json)/Motion.apk"
           echo "Anonymous APK verification passed"
+      - name: Add and verify the disclosure on every release
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, pathlib, subprocess
+          notice = pathlib.Path('NOTICE.md').read_text().strip()
+          assert notice in pathlib.Path('README.md').read_text()
+          def api(path, *args, data=None):
+              return json.loads(subprocess.check_output(['gh','api','repos/{owner}/{repo}/releases/'+path,*args], input=data))
+          for entry in json.loads(pathlib.Path('versions.json').read_text()):
+              tag = 'v'+entry['version']
+              release = api('tags/'+tag)
+              old = release['body'] or ''
+              if not old.replace('\r\n','\n').startswith(notice):
+                  body = notice+'\n\n'+old
+                  api(str(release['id']), '--method','PATCH','--input','-',data=json.dumps({'body':body}).encode())
+                  current = api('tags/'+tag)
+                  assert current['body'].replace('\r\n','\n').strip() == body.replace('\r\n','\n').strip()
+              print(tag, 'disclosure verified')
+          assert api('latest')['tag_name'] == tag
+          PY
