@@ -1,2 +1,19 @@
-# Motion-Releases
-Motion apk release
+# Motion for Android
+
+[Download the latest Motion.apk](https://github.com/CrackedJudgement/Motion-Releases/releases/latest/download/Motion.apk) · [All releases](https://github.com/CrackedJudgement/Motion-Releases/releases)
+
+Android 8 or newer. Install over 1.3 or later to keep settings. Earlier test builds use separate signing keys. Android normally blocks downgrades. Uninstalling clears settings.
+
+Only installers and release metadata are distributed here. Motion 1.11+ checks GitHub daily by default. Change this under Settings → Updates. Installation requires your approval.
+
+* [Motion 1.10](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.10/Motion.apk) — Adjustable listening window.
+* [Motion 1.9](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.9/Motion.apk) — Pickup and pocket removal detection.
+* [Motion 1.8](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.8/Motion.apk) — Three-round calibration and reduced battery use.
+* [Motion 1.7](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.7/Motion.apk) — Individual gesture calibration.
+* [Motion 1.6](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.6/Motion.apk) — Settings and hue controls.
+* [Motion 1.5](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.5/Motion.apk) — Selectable launcher icons.
+* [Motion 1.4](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.4/Motion.apk) — Native camera lens requests.
+* [Motion 1.3](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.3/Motion.apk) — Permanent signing, calibration sensitivity adjustments and phone camera option.
+* [Motion 1.2](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.2/Motion.apk) — First-run permission setup. Legacy test signature. Incompatible with in-place updates.
+* [Motion 1.1](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.1/Motion.apk) — Motion Camera and lens switching. Legacy test signature. Incompatible with in-place updates.
+* [Motion 1.0](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.0/Motion.apk) — Original gesture controls. Legacy test signature. Incompatible with in-place updates.

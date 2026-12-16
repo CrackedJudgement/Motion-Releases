@@ -1,0 +1,43 @@
+name: Publish installers
+on: [push, workflow_dispatch]
+permissions:
+  contents: write
+concurrency: publish-installers
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify and publish tagged APKs
+        run: |
+          set -euo pipefail
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "build-tools;35.0.0"
+          export PATH="$ANDROID_HOME/build-tools/35.0.0:$PATH"
+          last=$(jq 'length-1' versions.json)
+          for i in $(seq 0 "$last"); do
+            v=$(jq -r ".[$i].version" versions.json)
+            [[ "$v" =~ ^[0-9]+\.[0-9]+$ ]]
+            if gh release view "v$v" >/dev/null 2>&1; then continue; fi
+            file="apk/$v/Motion.apk"
+            jq ".[$i]" versions.json > update.json
+            echo "$(jq -r .sha256 update.json)  $file" | sha256sum -c -
+            apksigner verify --print-certs "$file" > cert
+            if ((i>=3)); then grep -q 'certificate SHA-256 digest: b509e9634c773d2a7d8fb35398ff48d9319b9c27de90d5c68003d6e6af288816' cert; fi
+            aapt dump badging "$file" > info
+            grep -F "package: name='dev.motion.gestures' versionCode='$(jq .code update.json)' versionName='$v'" info
+            flags=(--latest=false)
+            if ((i<3)); then flags+=(--prerelease); fi
+            if ((i==last)); then flags=(--latest); fi
+            jq -r .notes update.json > notes
+            echo >> notes
+            echo "SHA-256: $(jq -r .sha256 update.json)" >> notes
+            gh release create "v$v" "$file" update.json --title "Motion $v" --notes-file notes --target "$GITHUB_SHA" "${flags[@]}"
+            gh release download "v$v" -p Motion.apk -D "check/$i"
+            cmp "$file" "check/$i/Motion.apk"
+          done
+          curl -fsSL --retry 4 --retry-all-errors "https://github.com/$GITHUB_REPOSITORY/releases/latest/download/update.json" | jq -e ".code == $((last+1))"
