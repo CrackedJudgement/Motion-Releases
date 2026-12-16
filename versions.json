@@ -64,5 +64,11 @@
     "code": 11,
     "sha256": "72fc1b1d5fbc741c5f94bb426347ba20c8064f3202e78d71c396ae5c9e54027b",
     "notes": "Adjustable listening window."
+  },
+  {
+    "version": "1.11",
+    "code": 12,
+    "sha256": "6a7de5e97c82e3d533eb96558f67b2d57dcac65fb9a740709c3aa391227aa740",
+    "notes": "Automatic update checks, optional alerts, verified downloads and version history."
   }
 ]

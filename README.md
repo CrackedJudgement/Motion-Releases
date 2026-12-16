@@ -6,6 +6,7 @@ Android 8 or newer. Install over 1.3 or later to keep settings. Earlier test bui
 
 Only installers and release metadata are distributed here. Motion 1.11+ checks GitHub daily by default. Change this under Settings → Updates. Installation requires your approval.
 
+* [Motion 1.11](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.11/Motion.apk) — Automatic update checks, optional alerts, verified downloads and version history.
 * [Motion 1.10](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.10/Motion.apk) — Adjustable listening window.
 * [Motion 1.9](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.9/Motion.apk) — Pickup and pocket removal detection.
 * [Motion 1.8](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.8/Motion.apk) — Three-round calibration and reduced battery use.

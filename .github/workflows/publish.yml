@@ -41,3 +41,6 @@ jobs:
             cmp "$file" "check/$i/Motion.apk"
           done
           curl -fsSL --retry 4 --retry-all-errors "https://github.com/$GITHUB_REPOSITORY/releases/latest/download/update.json" | jq -e ".code == $((last+1))"
+          curl -fsSL --retry 4 --retry-all-errors "https://github.com/$GITHUB_REPOSITORY/releases/latest/download/Motion.apk" -o public.apk
+          cmp public.apk "apk/$(jq -r ".[$last].version" versions.json)/Motion.apk"
+          echo "Anonymous APK verification passed"
