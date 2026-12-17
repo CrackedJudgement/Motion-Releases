@@ -10,6 +10,22 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
+      - name: Withdraw affected Quick Wheel releases
+        env:
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          gh release edit v1.12.2 --latest
+          for tag in v1.13.3 v1.13.1 v1.13; do
+            if gh release view "$tag" >/dev/null 2>&1; then
+              gh release edit "$tag" --draft
+            fi
+          done
+          test "$(gh api repos/$GH_REPO/releases/latest --jq .tag_name)" = v1.12.2
+          for tag in v1.13.3 v1.13.1 v1.13; do
+            test "$(curl -sS -o /dev/null -w '%{http_code}' "https://github.com/$GH_REPO/releases/download/$tag/Motion.apk")" = 404
+            echo "Withdrawn $tag"
+          done
       - uses: actions/checkout@v4
         with:
           persist-credentials: false

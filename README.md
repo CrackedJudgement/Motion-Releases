@@ -1,5 +1,8 @@
 # Motion for Android
 
+> [!CAUTION]
+> **Motion 1.13 through 1.13.3 withdrawn.** Quick Wheel can block touchscreen input. Keep Motion Quick Wheel disabled in Accessibility. If touch is blocked, [start in Safe Mode](https://support.google.com/pixelphone/answer/2852139) and disable the service or uninstall Motion. Uninstalling clears settings. Android normally blocks downgrades.
+
 > [!WARNING]
 > **AI-generated software**
 > OpenAI Codex generated Motion’s Android code under the project owner’s direction. The app may contain bugs. Gesture detection and battery use can vary by phone. Review each permission and grant only the access you need for the features you use.
@@ -10,9 +13,6 @@ Android 8 or newer. Install over 1.3 or later to keep settings. Earlier test bui
 
 Only installers and release metadata are distributed here. Motion 1.11+ checks GitHub daily by default. Change this under Settings → Updates. Installation requires your approval.
 
-* [Motion 1.13.3](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.13.3/Motion.apk) — Quick Wheel activation fixes and reduced idle sensor wakeups. Deep sleep may delay pickup or flip detection.
-* [Motion 1.13.1](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.13.1/Motion.apk) — Quick Wheel on the main screen, easier activation and expanded app discovery.
-* [Motion 1.13](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.13/Motion.apk) — Quick Wheel with eight editable shortcuts. Enable the optional gesture in Settings → Quick Wheel on Android 13+. Accessibility uses touch timing and position locally. No screenshots. The underlying app can respond too.
 * [Motion 1.12.2](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.12.2/Motion.apk) — Angle-based calibration and independent double-rock confirmation.
 * [Motion 1.12.1](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.12.1/Motion.apk) — Calculator gesture timing and calibration fixes.
 * [Motion 1.12](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.12/Motion.apk) — Double-rock calculator, battery improvements, rounded controls and optional update reminders.

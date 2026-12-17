@@ -88,23 +88,5 @@
     "code": 16,
     "sha256": "500552e7892c453e35e5cf01dc00dc49369f52e0808d6d19bf2be4c0bf4588b7",
     "notes": "- Calibrate the calculator with one forward-and-back rock per round.\n- Both rocks must match your saved tilt range to open the calculator. The default tolerance is ±10%.\n- Recalibrate for the best fit if you used the previous version."
-  },
-  {
-    "version": "1.13",
-    "code": 17,
-    "sha256": "a864a5d071c377b42e4a41afd9b772a874095f6715f16ab076d1f6d25f18e5d5",
-    "notes": "- Add Quick Wheel with eight editable app shortcuts and a searchable picker.\n- Choose Frequently used for slots based on Android screen time.\n- Preview under Settings → Quick Wheel. On Android 13+, optionally enable Motion Quick Wheel in Accessibility. Tap once, tap and hold nearby, then lift and select. Hold an icon to edit.\n- The original app may also react to taps and holds. Avoid using with screen readers."
-  },
-  {
-    "version": "1.13.1",
-    "code": 18,
-    "sha256": "291c912eb2cd057a4cca33c3174035f10cfeba62b567eef2c969ac2175af7642",
-    "notes": "- Quick Wheel now has its own main-screen card and Open wheel button.\n- More forgiving tap-and-hold timing and more reliable reopening.\n- Expanded app discovery and added a tray count.\n- If the shortcut was already enabled, turn Motion Quick Wheel off and back on in Accessibility."
-  },
-  {
-    "version": "1.13.3",
-    "code": 20,
-    "sha256": "58362b78ff2ab78091fb9251a55a1f30d7c2d7714b294da0ff93f5343e0107d1",
-    "notes": "- The main Quick Wheel switch opens Android Accessibility directly. Select Motion Quick Wheel there to enable it.\n- Edit wheel stays separate. Connection changes and service conflicts are shown on the main screen.\n- Improved tray refresh, empty-list recovery and tapping outside the wheel.\n- Reduced idle sensor wakeups and Quick Wheel processing. Pickup or flip detection may wait for the phone to wake in deep sleep."
   }
 ]
