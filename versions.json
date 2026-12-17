@@ -94,5 +94,11 @@
     "code": 17,
     "sha256": "a864a5d071c377b42e4a41afd9b772a874095f6715f16ab076d1f6d25f18e5d5",
     "notes": "- Add Quick Wheel with eight editable app shortcuts and a searchable picker.\n- Choose Frequently used for slots based on Android screen time.\n- Preview under Settings → Quick Wheel. On Android 13+, optionally enable Motion Quick Wheel in Accessibility. Tap once, tap and hold nearby, then lift and select. Hold an icon to edit.\n- The original app may also react to taps and holds. Avoid using with screen readers."
+  },
+  {
+    "version": "1.13.1",
+    "code": 18,
+    "sha256": "291c912eb2cd057a4cca33c3174035f10cfeba62b567eef2c969ac2175af7642",
+    "notes": "- Quick Wheel now has its own main-screen card and Open wheel button.\n- More forgiving tap-and-hold timing and more reliable reopening.\n- Expanded app discovery and added a tray count.\n- If the shortcut was already enabled, turn Motion Quick Wheel off and back on in Accessibility."
   }
 ]

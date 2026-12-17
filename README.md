@@ -10,6 +10,7 @@ Android 8 or newer. Install over 1.3 or later to keep settings. Earlier test bui
 
 Only installers and release metadata are distributed here. Motion 1.11+ checks GitHub daily by default. Change this under Settings → Updates. Installation requires your approval.
 
+* [Motion 1.13.1](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.13.1/Motion.apk) — Quick Wheel on the main screen, easier activation and expanded app discovery.
 * [Motion 1.13](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.13/Motion.apk) — Quick Wheel with eight editable shortcuts. Enable the optional gesture in Settings → Quick Wheel on Android 13+. Accessibility uses touch timing and position locally. No screenshots. The underlying app can respond too.
 * [Motion 1.12.2](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.12.2/Motion.apk) — Angle-based calibration and independent double-rock confirmation.
 * [Motion 1.12.1](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.12.1/Motion.apk) — Calculator gesture timing and calibration fixes.
