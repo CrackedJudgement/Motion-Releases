@@ -21,7 +21,7 @@ jobs:
           last=$(jq 'length-1' versions.json)
           for i in $(seq 0 "$last"); do
             v=$(jq -r ".[$i].version" versions.json)
-            [[ "$v" =~ ^[0-9]+\.[0-9]+$ ]]
+            [[ "$v" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]]
             if gh release view "v$v" >/dev/null 2>&1; then continue; fi
             file="apk/$v/Motion.apk"
             jq ".[$i]" versions.json > update.json
@@ -42,7 +42,9 @@ jobs:
             gh release download "v$v" -p Motion.apk -D "check/$i"
             cmp "$file" "check/$i/Motion.apk"
           done
-          curl -fsSL --retry 4 --retry-all-errors "https://github.com/$GITHUB_REPOSITORY/releases/latest/download/update.json" | jq -e ".code == $((last+1))"
+          curl -fsSL --retry 4 --retry-all-errors "https://github.com/$GITHUB_REPOSITORY/releases/latest/download/update.json" -o live.json
+          jq -S '.[-1]' versions.json > expected.json
+          jq -S . live.json | cmp expected.json -
           curl -fsSL --retry 4 --retry-all-errors "https://github.com/$GITHUB_REPOSITORY/releases/latest/download/Motion.apk" -o public.apk
           cmp public.apk "apk/$(jq -r ".[$last].version" versions.json)/Motion.apk"
           echo "Anonymous APK verification passed"
