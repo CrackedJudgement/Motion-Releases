@@ -88,5 +88,11 @@
     "code": 16,
     "sha256": "500552e7892c453e35e5cf01dc00dc49369f52e0808d6d19bf2be4c0bf4588b7",
     "notes": "- Calibrate the calculator with one forward-and-back rock per round.\n- Both rocks must match your saved tilt range to open the calculator. The default tolerance is ±10%.\n- Recalibrate for the best fit if you used the previous version."
+  },
+  {
+    "version": "1.13",
+    "code": 17,
+    "sha256": "a864a5d071c377b42e4a41afd9b772a874095f6715f16ab076d1f6d25f18e5d5",
+    "notes": "- Add Quick Wheel with eight editable app shortcuts and a searchable picker.\n- Choose Frequently used for slots based on Android screen time.\n- Preview under Settings → Quick Wheel. On Android 13+, optionally enable Motion Quick Wheel in Accessibility. Tap once, tap and hold nearby, then lift and select. Hold an icon to edit.\n- The original app may also react to taps and holds. Avoid using with screen readers."
   }
 ]
