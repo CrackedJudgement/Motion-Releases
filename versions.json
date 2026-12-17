@@ -82,5 +82,11 @@
     "code": 15,
     "sha256": "b80d59a3fdd080b3a59d95564880ee69ffc75b1aaf62872ce9058722e23479a3",
     "notes": "- Rock more slowly to open the calculator, with up to six seconds for two full rocks.\n- Follow the tilt counter during calibration and use Open calculator to check app launching.\n- Improved calculator compatibility on more phones."
+  },
+  {
+    "version": "1.12.2",
+    "code": 16,
+    "sha256": "500552e7892c453e35e5cf01dc00dc49369f52e0808d6d19bf2be4c0bf4588b7",
+    "notes": "- Calibrate the calculator with one forward-and-back rock per round.\n- Both rocks must match your saved tilt range to open the calculator. The default tolerance is ±10%.\n- Recalibrate for the best fit if you used the previous version."
   }
 ]
