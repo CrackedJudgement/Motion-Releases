@@ -70,5 +70,11 @@
     "code": 12,
     "sha256": "6a7de5e97c82e3d533eb96558f67b2d57dcac65fb9a740709c3aa391227aa740",
     "notes": "Automatic update checks, optional alerts, verified downloads and version history."
+  },
+  {
+    "version": "1.12",
+    "code": 13,
+    "sha256": "3f8b92e2968173eabe53c10335669ce30880a15d771cdd7680da461692708b79",
+    "notes": "- Rock your phone forward and back twice to open the calculator. Calibrate it with three practice rounds.\n- Enjoy more space around titles and rounded buttons.\n- Review changes before updating. Ignore a version to silence its reminders, or use the green dot in Settings to install later.\n- Reduced idle sensor work and unnecessary wake-ups."
   }
 ]
