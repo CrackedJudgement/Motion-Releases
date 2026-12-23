@@ -93,6 +93,6 @@
     "version": "1.12.3",
     "code": 32,
     "sha256": "ace85a48470c706dde0cb3b749ecdb7f66b19c9a03cf2eb66af50da649aa46f3",
-    "notes": "- Calibration shows Listening with animated dots. Interruptions discard unfinished movements and keep completed rounds until you continue.\n- Motion recovers stalled gesture sensors while awake and refreshes pocket detection on unlock.\n- Resume after restart defaults on for enabled listening and respects an existing off setting. Android battery restrictions can delay startup.\n- No radial menu, floating button or accessibility service.\n"
+    "notes": "- Calibration shows Listening with animated dots. Interruptions discard unfinished movements and keep completed rounds until you continue.\n- Motion recovers stalled gesture sensors while awake and refreshes pocket detection on unlock.\n- Resume after restart defaults on for enabled listening and respects an existing off setting. Android battery restrictions can delay startup.\n"
   }
 ]
