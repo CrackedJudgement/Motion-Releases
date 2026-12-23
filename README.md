@@ -13,6 +13,7 @@ Android 8 or newer. Install over 1.3 or later to keep settings. Earlier test bui
 
 Only installers and release metadata are distributed here. Motion 1.11+ checks GitHub daily by default. Change this under Settings → Updates. Installation requires your approval.
 
+* [Motion 1.12.3](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.12.3/Motion.apk) — Interrupted calibration recovery, animated listening feedback and sensor restart fixes.
 * [Motion 1.12.2](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.12.2/Motion.apk) — Angle-based calibration and independent double-rock confirmation.
 * [Motion 1.12.1](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.12.1/Motion.apk) — Calculator gesture timing and calibration fixes.
 * [Motion 1.12](https://github.com/CrackedJudgement/Motion-Releases/releases/download/v1.12/Motion.apk) — Double-rock calculator, battery improvements, rounded controls and optional update reminders.
