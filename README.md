@@ -2,9 +2,6 @@
 
 Chop twice to toggle the flashlight. Twist your wrist twice to open the camera. Motion brings these gesture shortcuts to Android 8+ phones with compatible motion sensors, even if your phone has no built-in gesture controls.
 
-> [!CAUTION]
-> **Motion 1.13 through 1.13.3 withdrawn.** Quick Wheel can block touchscreen input. Keep Motion Quick Wheel disabled in Accessibility. If touch is blocked, [start in Safe Mode](https://support.google.com/pixelphone/answer/2852139) and disable the service or uninstall Motion. Uninstalling clears settings. Android normally blocks downgrades.
-
 > [!WARNING]
 > **AI-generated software**
 > OpenAI Codex generated Motion’s Android code under the project owner’s direction. The app may contain bugs. Gesture detection and battery use can vary by phone. Review each permission and grant only the access you need for the features you use.
