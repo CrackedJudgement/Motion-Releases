@@ -9,17 +9,33 @@ Chop twice to toggle the flashlight. Twist your wrist twice to open the camera. 
 > **AI-generated software**
 > OpenAI Codex generated Motion’s Android code under the project owner’s direction. The app may contain bugs. Gesture detection and battery use can vary by phone. Review each permission and grant only the access you need for the features you use.
 
+## Screenshots
+
+| Gesture controls | Flashlight calibration | Battery settings |
+| :---: | :---: | :---: |
+| [<img src="screenshots/gestures.png" width="260" alt="Fast flashlight and Quick capture with separate sensitivity sliders">](screenshots/gestures.png) | [<img src="screenshots/calibration.png" width="260" alt="Three rounds of double chop calibration for the flashlight">](screenshots/calibration.png) | [<img src="screenshots/battery.png" width="260" alt="Screen-off listening with an eight-second window and pocket protection">](screenshots/battery.png) |
+
+Motion 1.12.3 on a Pixel 4 emulator running Android 13. Tap any screenshot to enlarge it.
+
 [Download the latest Motion.apk](https://github.com/CrackedJudgement/Motion-Releases/releases/latest/download/Motion.apk) · [All releases](https://github.com/CrackedJudgement/Motion-Releases/releases)
 
 ## Android gestures and shortcuts
 
 | Shortcut | How to use it |
 | --- | --- |
-| **Fast flashlight (chop chop)** | Make two chopping motions to turn the flashlight or torch on or off. |
-| **Quick capture (twist for camera)** | Twist twice to launch the camera. Repeat to switch between front and rear lenses in Motion Camera. Support varies with the phone’s camera app. |
-| **Pick up to silence** | Lift a resting phone while a call rings to switch the ringer from sound to vibrate. |
-| **Flip for Do Not Disturb** | Place the phone face down for alarms-only mode. Lift it to leave that mode. Requires Do Not Disturb access. |
-| **Rock to open calculator** | Rock the top of the phone forward and back twice. |
+| **Fast flashlight · Chop twice** | Chop twice to toggle the flashlight or torch. |
+| **Quick capture · Twist to open camera** | Twist your wrist twice to launch the camera. Double twist again to flip between the selfie and rear cameras in Motion Camera. Lens switching varies with the phone’s camera app. |
+| **Pick up to silence · Lift to vibrate** | Lift a resting phone during an incoming call to switch the ringer from sound to vibrate. |
+| **Flip to silence · Do Not Disturb** | Turn the phone face down for alarms-only mode. Lift it to leave that mode. Requires Do Not Disturb access. |
+| **Rock to open calculator** | Tilt the top of the phone toward you and back twice, like a gentle nod. |
+
+### Can I shake my phone to turn on the flashlight?
+
+Use two short chops in the same direction for the shake-to-light shortcut. If Motion misses your double chop, open **Calibrate flashlight** and repeat your usual double chop three times.
+
+### Do I flip or twist my phone to open the camera?
+
+Twist your wrist twice, as if turning a doorknob. Flipping the phone face down is a separate shortcut for silencing calls and notifications.
 
 ## Set up gesture controls
 
@@ -35,7 +51,7 @@ Enable **Screen-off listening** in Settings. Picking up your phone or taking it 
 
 Install over 1.3 or later to keep settings. Earlier test builds use separate signing keys. Android normally blocks downgrades. Uninstalling clears settings.
 
-Only installers and release metadata are distributed here. Motion 1.11+ checks GitHub daily by default. Change this under Settings → Updates. Installation requires your approval.
+This repository hosts APKs, release notes and screenshots. Motion 1.11+ checks GitHub daily by default. Change this under Settings → Updates. Installation requires your approval.
 
 ### Previous and current versions
 
