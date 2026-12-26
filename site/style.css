@@ -79,3 +79,13 @@ h1{font-size:clamp(49px,12.5vw,78px);margin:18px 0 20px}
 .block{padding:48px 0}.grid{grid-template-columns:1fr 1fr;margin-top:32px}.faq>div:first-child{margin-bottom:16px}summary{font-size:16px}}
 @media(max-width:520px){
 .links{gap:14px}.links a:first-child{display:none}.grid{grid-template-columns:1fr;gap:24px}article{display:grid;grid-template-columns:48px 1fr}article svg{grid-row:span 2;margin-top:3px;width:29px}h3{margin:0}small{font-size:12px}.bottom{font-size:14px}}
+
+.legal-links{height:auto;justify-content:flex-start;gap:24px;flex-wrap:wrap;margin-top:10px;font-size:14px;color:var(--muted)}
+.legal-links a{display:inline-flex;align-items:center;min-height:44px}
+.legal-links a:hover,.legal-links a:focus-visible{color:var(--mint);text-decoration:underline}
+.policy{max-width:680px;padding:clamp(36px,6vw,78px) 0;border-bottom:1px solid var(--line)}
+.policy h1{font-size:clamp(38px,6vw,60px);letter-spacing:-.045em;line-height:1.1;margin:0 0 22px}
+.policy h2{font-size:23px;letter-spacing:-.025em;margin:32px 0 9px}
+.policy p{font-size:17px;line-height:1.7}
+.policy a{color:var(--mint);text-decoration:underline;text-underline-offset:3px}
+.policy .date{font-size:14px;margin-top:34px}
