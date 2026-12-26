@@ -14,7 +14,7 @@ Chop twice to toggle the flashlight. Twist your wrist twice to open the camera. 
 
 Motion 1.12.3 on a Pixel 4 emulator running Android 13. Tap any screenshot to enlarge it.
 
-[Download the latest Motion.apk](https://github.com/CrackedJudgement/Motion-Releases/releases/latest/download/Motion.apk) · [All releases](https://github.com/CrackedJudgement/Motion-Releases/releases)
+[Visit the Motion website](https://crackedjudgement.github.io/Motion-Releases/) · [Download the latest Motion.apk](https://github.com/CrackedJudgement/Motion-Releases/releases/latest/download/Motion.apk) · [All releases](https://github.com/CrackedJudgement/Motion-Releases/releases)
 
 ## Android gestures and shortcuts
 
