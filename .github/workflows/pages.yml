@@ -1,0 +1,33 @@
+name: Motion website
+on:
+  push:
+    branches: [main]
+    paths: ['site/**', 'screenshots/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          cp -r screenshots site/
+          test -s site/index.html
+          for screen in gestures calibration battery; do test -s "site/screenshots/$screen.png"; done
+          grep -Fq 'https://github.com/CrackedJudgement/Motion-Releases/releases/latest/download/Motion.apk' site/index.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - uses: actions/deploy-pages@v4
+        id: publish
